@@ -1,0 +1,725 @@
+{
+  "categories": [
+    "肉類",
+    "魚介",
+    "卵・乳",
+    "豆類",
+    "穀物",
+    "野菜",
+    "果物",
+    "ナッツ",
+    "その他",
+    "すき家",
+    "吉野家",
+    "松屋",
+    "マクドナルド",
+    "サイゼリヤ",
+    "コンビニ"
+  ],
+  "foods": [
+    {
+      "name": "鶏むね肉(100g)",
+      "protein": 23.3,
+      "fat": 1.9,
+      "carbs": 0.0,
+      "calories": 116.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "鶏もも肉(100g)",
+      "protein": 17.3,
+      "fat": 14.2,
+      "carbs": 0.0,
+      "calories": 200.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "鶏ささみ(100g)",
+      "protein": 24.6,
+      "fat": 0.8,
+      "carbs": 0.0,
+      "calories": 109.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "豚ロース(100g)",
+      "protein": 19.3,
+      "fat": 19.2,
+      "carbs": 0.2,
+      "calories": 263.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "豚ひれ肉(100g)",
+      "protein": 22.8,
+      "fat": 3.7,
+      "carbs": 0.3,
+      "calories": 130.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "牛もも肉(100g)",
+      "protein": 21.2,
+      "fat": 10.7,
+      "carbs": 0.6,
+      "calories": 193.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "牛バラ肉(100g)",
+      "protein": 11.0,
+      "fat": 39.4,
+      "carbs": 0.1,
+      "calories": 395.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "ラム肩ロース(100g)",
+      "protein": 17.1,
+      "fat": 21.5,
+      "carbs": 0.1,
+      "calories": 270.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "合いびき肉(100g)",
+      "protein": 17.5,
+      "fat": 21.1,
+      "carbs": 0.0,
+      "calories": 272.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "鶏レバー(100g)",
+      "protein": 18.9,
+      "fat": 3.1,
+      "carbs": 0.6,
+      "calories": 111.0,
+      "cat": "肉類"
+    },
+    {
+      "name": "サーモン(100g)",
+      "protein": 22.3,
+      "fat": 17.6,
+      "carbs": 0.1,
+      "calories": 268.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "マグロ赤身(100g)",
+      "protein": 26.4,
+      "fat": 1.4,
+      "carbs": 0.1,
+      "calories": 125.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "サバ水煮缶(100g)",
+      "protein": 20.9,
+      "fat": 10.7,
+      "carbs": 0.3,
+      "calories": 190.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "イワシ水煮缶(100g)",
+      "protein": 20.4,
+      "fat": 9.3,
+      "carbs": 0.0,
+      "calories": 188.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "ツナ缶(水煮・70g)",
+      "protein": 17.5,
+      "fat": 0.4,
+      "carbs": 0.1,
+      "calories": 71.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "タラ(100g)",
+      "protein": 17.6,
+      "fat": 0.2,
+      "carbs": 0.1,
+      "calories": 77.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "エビ(100g)",
+      "protein": 18.4,
+      "fat": 0.3,
+      "carbs": 0.1,
+      "calories": 97.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "ホタテ(100g)",
+      "protein": 13.5,
+      "fat": 0.9,
+      "carbs": 1.5,
+      "calories": 72.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "鮭(100g)",
+      "protein": 22.3,
+      "fat": 4.1,
+      "carbs": 0.1,
+      "calories": 133.0,
+      "cat": "魚介"
+    },
+    {
+      "name": "卵(1個・60g)",
+      "protein": 7.4,
+      "fat": 6.1,
+      "carbs": 0.2,
+      "calories": 91.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "卵白(60g)",
+      "protein": 7.0,
+      "fat": 0.0,
+      "carbs": 0.5,
+      "calories": 29.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "牛乳(200ml)",
+      "protein": 6.6,
+      "fat": 7.6,
+      "carbs": 9.6,
+      "calories": 134.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "ギリシャヨーグルト(100g)",
+      "protein": 10.0,
+      "fat": 0.4,
+      "carbs": 3.6,
+      "calories": 59.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "無脂肪ヨーグルト(100g)",
+      "protein": 4.3,
+      "fat": 0.1,
+      "carbs": 5.7,
+      "calories": 40.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "カッテージチーズ(100g)",
+      "protein": 13.3,
+      "fat": 4.5,
+      "carbs": 1.9,
+      "calories": 105.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "チーズ(1枚・20g)",
+      "protein": 4.5,
+      "fat": 6.8,
+      "carbs": 0.3,
+      "calories": 81.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "プロテインパウダー(30g)",
+      "protein": 22.0,
+      "fat": 1.5,
+      "carbs": 3.0,
+      "calories": 114.0,
+      "cat": "卵・乳"
+    },
+    {
+      "name": "豆腐(100g)",
+      "protein": 6.6,
+      "fat": 4.2,
+      "carbs": 1.6,
+      "calories": 72.0,
+      "cat": "豆類"
+    },
+    {
+      "name": "絹ごし豆腐(150g)",
+      "protein": 8.3,
+      "fat": 5.3,
+      "carbs": 3.2,
+      "calories": 95.0,
+      "cat": "豆類"
+    },
+    {
+      "name": "納豆(1パック・50g)",
+      "protein": 8.3,
+      "fat": 5.0,
+      "carbs": 6.1,
+      "calories": 100.0,
+      "cat": "豆類"
+    },
+    {
+      "name": "枝豆(100g)",
+      "protein": 11.5,
+      "fat": 6.1,
+      "carbs": 8.8,
+      "calories": 135.0,
+      "cat": "豆類"
+    },
+    {
+      "name": "ゆで大豆(100g)",
+      "protein": 14.8,
+      "fat": 9.8,
+      "carbs": 7.0,
+      "calories": 180.0,
+      "cat": "豆類"
+    },
+    {
+      "name": "豆乳(無調整・200ml)",
+      "protein": 7.2,
+      "fat": 4.0,
+      "carbs": 6.1,
+      "calories": 92.0,
+      "cat": "豆類"
+    },
+    {
+      "name": "白米(150g・茶碗1杯)",
+      "protein": 3.8,
+      "fat": 0.5,
+      "carbs": 55.7,
+      "calories": 252.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "玄米(150g)",
+      "protein": 4.2,
+      "fat": 1.5,
+      "carbs": 53.4,
+      "calories": 248.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "食パン(6枚切1枚・60g)",
+      "protein": 5.6,
+      "fat": 2.6,
+      "carbs": 28.0,
+      "calories": 156.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "パスタ(乾100g)",
+      "protein": 12.2,
+      "fat": 1.8,
+      "carbs": 70.2,
+      "calories": 379.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "うどん(200g)",
+      "protein": 5.2,
+      "fat": 0.8,
+      "carbs": 41.6,
+      "calories": 210.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "そば(200g)",
+      "protein": 9.6,
+      "fat": 2.0,
+      "carbs": 48.0,
+      "calories": 264.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "オートミール(40g)",
+      "protein": 5.4,
+      "fat": 2.8,
+      "carbs": 26.4,
+      "calories": 152.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "さつまいも(100g)",
+      "protein": 1.2,
+      "fat": 0.2,
+      "carbs": 29.7,
+      "calories": 132.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "じゃがいも(100g)",
+      "protein": 1.6,
+      "fat": 0.1,
+      "carbs": 17.6,
+      "calories": 76.0,
+      "cat": "穀物"
+    },
+    {
+      "name": "ブロッコリー(100g)",
+      "protein": 4.3,
+      "fat": 0.5,
+      "carbs": 6.6,
+      "calories": 37.0,
+      "cat": "野菜"
+    },
+    {
+      "name": "ほうれん草(100g)",
+      "protein": 2.2,
+      "fat": 0.4,
+      "carbs": 3.1,
+      "calories": 25.0,
+      "cat": "野菜"
+    },
+    {
+      "name": "キャベツ(100g)",
+      "protein": 1.3,
+      "fat": 0.2,
+      "carbs": 5.2,
+      "calories": 23.0,
+      "cat": "野菜"
+    },
+    {
+      "name": "トマト(1個・150g)",
+      "protein": 1.1,
+      "fat": 0.2,
+      "carbs": 5.6,
+      "calories": 29.0,
+      "cat": "野菜"
+    },
+    {
+      "name": "アスパラガス(100g)",
+      "protein": 2.6,
+      "fat": 0.2,
+      "carbs": 3.9,
+      "calories": 22.0,
+      "cat": "野菜"
+    },
+    {
+      "name": "きのこ類ミックス(100g)",
+      "protein": 2.5,
+      "fat": 0.3,
+      "carbs": 5.5,
+      "calories": 22.0,
+      "cat": "野菜"
+    },
+    {
+      "name": "アボカド(半分・80g)",
+      "protein": 1.7,
+      "fat": 15.4,
+      "carbs": 2.5,
+      "calories": 160.0,
+      "cat": "野菜"
+    },
+    {
+      "name": "バナナ(1本・100g)",
+      "protein": 1.1,
+      "fat": 0.2,
+      "carbs": 22.5,
+      "calories": 93.0,
+      "cat": "果物"
+    },
+    {
+      "name": "りんご(100g)",
+      "protein": 0.2,
+      "fat": 0.1,
+      "carbs": 14.3,
+      "calories": 61.0,
+      "cat": "果物"
+    },
+    {
+      "name": "オレンジ(1個・130g)",
+      "protein": 1.2,
+      "fat": 0.1,
+      "carbs": 16.0,
+      "calories": 65.0,
+      "cat": "果物"
+    },
+    {
+      "name": "ブルーベリー(50g)",
+      "protein": 0.4,
+      "fat": 0.2,
+      "carbs": 6.4,
+      "calories": 28.0,
+      "cat": "果物"
+    },
+    {
+      "name": "アーモンド(30g)",
+      "protein": 6.0,
+      "fat": 16.1,
+      "carbs": 5.8,
+      "calories": 182.0,
+      "cat": "ナッツ"
+    },
+    {
+      "name": "くるみ(30g)",
+      "protein": 4.4,
+      "fat": 19.6,
+      "carbs": 2.5,
+      "calories": 202.0,
+      "cat": "ナッツ"
+    },
+    {
+      "name": "カシューナッツ(30g)",
+      "protein": 5.1,
+      "fat": 13.5,
+      "carbs": 8.5,
+      "calories": 172.0,
+      "cat": "ナッツ"
+    },
+    {
+      "name": "オリーブオイル(大1)",
+      "protein": 0.0,
+      "fat": 14.0,
+      "carbs": 0.0,
+      "calories": 119.0,
+      "cat": "ナッツ"
+    },
+    {
+      "name": "ピーナッツバター(15g)",
+      "protein": 3.8,
+      "fat": 7.5,
+      "carbs": 2.5,
+      "calories": 90.0,
+      "cat": "ナッツ"
+    },
+    {
+      "name": "味噌汁(1杯)",
+      "protein": 2.4,
+      "fat": 0.8,
+      "carbs": 4.5,
+      "calories": 35.0,
+      "cat": "その他"
+    },
+    {
+      "name": "プロテインバー(1本)",
+      "protein": 20.0,
+      "fat": 8.0,
+      "carbs": 22.0,
+      "calories": 230.0,
+      "cat": "その他"
+    },
+    {
+      "name": "おにぎり(1個・100g)",
+      "protein": 2.7,
+      "fat": 0.5,
+      "carbs": 38.5,
+      "calories": 179.0,
+      "cat": "その他"
+    },
+    {
+      "name": "サラダチキン(1枚・110g)",
+      "protein": 25.8,
+      "fat": 1.4,
+      "carbs": 0.3,
+      "calories": 124.0,
+      "cat": "その他"
+    },
+    {
+      "name": "すき家 牛丼(並盛)",
+      "protein": 22.0,
+      "fat": 13.0,
+      "carbs": 86.0,
+      "calories": 556.0,
+      "cat": "すき家"
+    },
+    {
+      "name": "すき家 牛丼(大盛)",
+      "protein": 28.0,
+      "fat": 17.0,
+      "carbs": 117.0,
+      "calories": 738.0,
+      "cat": "すき家"
+    },
+    {
+      "name": "すき家 ねぎ玉牛丼(並)",
+      "protein": 27.0,
+      "fat": 17.0,
+      "carbs": 86.0,
+      "calories": 617.0,
+      "cat": "すき家"
+    },
+    {
+      "name": "すき家 朝定食(とろろ)",
+      "protein": 22.0,
+      "fat": 8.0,
+      "carbs": 72.0,
+      "calories": 452.0,
+      "cat": "すき家"
+    },
+    {
+      "name": "すき家 3種チーズ牛丼(並)",
+      "protein": 26.0,
+      "fat": 19.0,
+      "carbs": 86.0,
+      "calories": 627.0,
+      "cat": "すき家"
+    },
+    {
+      "name": "吉野家 牛丼(並盛)",
+      "protein": 20.0,
+      "fat": 11.0,
+      "carbs": 82.0,
+      "calories": 511.0,
+      "cat": "吉野家"
+    },
+    {
+      "name": "吉野家 牛丼(大盛)",
+      "protein": 27.0,
+      "fat": 15.0,
+      "carbs": 110.0,
+      "calories": 691.0,
+      "cat": "吉野家"
+    },
+    {
+      "name": "吉野家 牛皿(並)",
+      "protein": 14.0,
+      "fat": 9.0,
+      "carbs": 8.0,
+      "calories": 173.0,
+      "cat": "吉野家"
+    },
+    {
+      "name": "吉野家 牛鮭定食",
+      "protein": 29.0,
+      "fat": 9.0,
+      "carbs": 74.0,
+      "calories": 497.0,
+      "cat": "吉野家"
+    },
+    {
+      "name": "松屋 牛めし(並)",
+      "protein": 19.0,
+      "fat": 12.0,
+      "carbs": 80.0,
+      "calories": 505.0,
+      "cat": "松屋"
+    },
+    {
+      "name": "松屋 豚汁定食",
+      "protein": 22.0,
+      "fat": 14.0,
+      "carbs": 76.0,
+      "calories": 532.0,
+      "cat": "松屋"
+    },
+    {
+      "name": "松屋 チキン定食",
+      "protein": 34.0,
+      "fat": 12.0,
+      "carbs": 74.0,
+      "calories": 548.0,
+      "cat": "松屋"
+    },
+    {
+      "name": "松屋 ビーフカレー(並)",
+      "protein": 17.0,
+      "fat": 14.0,
+      "carbs": 90.0,
+      "calories": 562.0,
+      "cat": "松屋"
+    },
+    {
+      "name": "マック ビッグマック",
+      "protein": 26.0,
+      "fat": 27.0,
+      "carbs": 44.0,
+      "calories": 525.0,
+      "cat": "マクドナルド"
+    },
+    {
+      "name": "マック てりやきバーガー",
+      "protein": 15.0,
+      "fat": 16.0,
+      "carbs": 45.0,
+      "calories": 387.0,
+      "cat": "マクドナルド"
+    },
+    {
+      "name": "マック マックチキン",
+      "protein": 18.0,
+      "fat": 17.0,
+      "carbs": 37.0,
+      "calories": 371.0,
+      "cat": "マクドナルド"
+    },
+    {
+      "name": "マック マックフライポテト(M)",
+      "protein": 4.0,
+      "fat": 17.0,
+      "carbs": 53.0,
+      "calories": 392.0,
+      "cat": "マクドナルド"
+    },
+    {
+      "name": "マック エッグマックマフィン",
+      "protein": 18.0,
+      "fat": 13.0,
+      "carbs": 27.0,
+      "calories": 295.0,
+      "cat": "マクドナルド"
+    },
+    {
+      "name": "サイゼ ミラノ風ドリア",
+      "protein": 17.0,
+      "fat": 17.0,
+      "carbs": 54.0,
+      "calories": 445.0,
+      "cat": "サイゼリヤ"
+    },
+    {
+      "name": "サイゼ ハンバーグステーキ",
+      "protein": 22.0,
+      "fat": 23.0,
+      "carbs": 14.0,
+      "calories": 347.0,
+      "cat": "サイゼリヤ"
+    },
+    {
+      "name": "サイゼ 辛味チキン",
+      "protein": 32.0,
+      "fat": 10.0,
+      "carbs": 16.0,
+      "calories": 284.0,
+      "cat": "サイゼリヤ"
+    },
+    {
+      "name": "セブン サラダチキン(プレーン)",
+      "protein": 25.0,
+      "fat": 1.5,
+      "carbs": 0.4,
+      "calories": 113.0,
+      "cat": "コンビニ"
+    },
+    {
+      "name": "セブン ゆでたまご(2個)",
+      "protein": 12.4,
+      "fat": 10.4,
+      "carbs": 0.4,
+      "calories": 144.0,
+      "cat": "コンビニ"
+    },
+    {
+      "name": "セブン おにぎり 鮭",
+      "protein": 5.8,
+      "fat": 1.3,
+      "carbs": 38.2,
+      "calories": 184.0,
+      "cat": "コンビニ"
+    },
+    {
+      "name": "セブン おにぎり ツナマヨ",
+      "protein": 5.4,
+      "fat": 5.8,
+      "carbs": 39.2,
+      "calories": 228.0,
+      "cat": "コンビニ"
+    },
+    {
+      "name": "セブン ブランパン(2個)",
+      "protein": 8.0,
+      "fat": 6.8,
+      "carbs": 22.0,
+      "calories": 183.0,
+      "cat": "コンビニ"
+    }
+  ]
+}
